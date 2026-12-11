@@ -155,6 +155,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prefect Agentic Access](https://apis.io/agentic-access/prefect/prefect-agentic-access/)
 
+#### JSON Schema (170)
+
+The data models the API reads and writes.
+
+- [AccountMemberSummaryResponse](https://apis.io/schemas/prefect/prefect-account-member-summary-response/)
+- [AccountMembershipBulkSetActive](https://apis.io/schemas/prefect/prefect-account-membership-bulk-set-active/)
+- [AccountMembershipUpdate](https://apis.io/schemas/prefect/prefect-account-membership-update/)
+- [AccountMembershipsResponse](https://apis.io/schemas/prefect/prefect-account-memberships-response/)
+- [AccountPermission](https://apis.io/schemas/prefect/prefect-account-permission/)
+- [AccountResponse](https://apis.io/schemas/prefect/prefect-account-response/)
+- [AccountRole](https://apis.io/schemas/prefect/prefect-account-role/)
+- [AccountRoleUpdate](https://apis.io/schemas/prefect/prefect-account-role-update/)
+- [AccountSettingsUpdate](https://apis.io/schemas/prefect/prefect-account-settings-update/)
+- [AccountUpdate](https://apis.io/schemas/prefect/prefect-account-update/)
+- [APIKeyCreate](https://apis.io/schemas/prefect/prefect-apikey-create/)
+- [APIKeyCreateResponse](https://apis.io/schemas/prefect/prefect-apikey-create-response/)
+- [APIKeyReadResponse](https://apis.io/schemas/prefect/prefect-apikey-read-response/)
+- [Artifact](https://apis.io/schemas/prefect/prefect-artifact/)
+- [ArtifactCollection](https://apis.io/schemas/prefect/prefect-artifact-collection/)
+- [ArtifactCreate](https://apis.io/schemas/prefect/prefect-artifact-create/)
+- [AssetCatalogItem](https://apis.io/schemas/prefect/prefect-asset-catalog-item/)
+- [AssetDependency](https://apis.io/schemas/prefect/prefect-asset-dependency/)
+- [AssetGraph](https://apis.io/schemas/prefect/prefect-asset-graph/)
+- [AssetGraphPage](https://apis.io/schemas/prefect/prefect-asset-graph-page/)
+- [AssetPublicationCreate](https://apis.io/schemas/prefect/prefect-asset-publication-create/)
+- [AssetSubscriptionCreate](https://apis.io/schemas/prefect/prefect-asset-subscription-create/)
+- [Automation](https://apis.io/schemas/prefect/prefect-automation/)
+- [AutomationCreate](https://apis.io/schemas/prefect/prefect-automation-create/)
+- [AutomationPartialUpdate](https://apis.io/schemas/prefect/prefect-automation-partial-update/)
+- …and 145 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Prefect Context](https://apis.io/jsonld/prefect/prefect-context/)
+
 #### Collections (62)
 
 Postman and Open Collection request collections.
@@ -185,6 +222,12 @@ Postman and Open Collection request collections.
 - [Prefect Cloud Account Billing Download API](https://apis.io/collections/prefect/open-prefect-download-api/)
 - [Prefect Cloud Account Billing Event Publications API](https://apis.io/collections/prefect/open-prefect-event-publications-api/)
 - …and 37 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Prefect API Rules](https://apis.io/rules/prefect/prefect-rules/)
 
 #### Security (2)
 
@@ -217,12 +260,15 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.prefect.io/)
+- [Documentation](https://www.prefect.io/docs)
 - [Getting started](https://docs.prefect.io/v3/get-started/quickstart)
+- [API reference](https://www.prefect.io/llms.txt)
 - [Pricing](https://www.prefect.io/pricing)
 - [Support](https://www.prefect.io/support)
 - [Changelog](https://www.prefect.io/changelog)
 - [Blog](https://www.prefect.io/blog)
 - [Security](https://www.prefect.io/security)
+- [Compliance](https://www.prefect.io/security)
 - [Terms of service](https://www.prefect.io/legal/terms)
 - [Privacy policy](https://www.prefect.io/privacy-policy)
 - [GitHub](https://github.com/PrefectHQ)
@@ -230,18 +276,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 62.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 41.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 52.6 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 71.1 |
+| Contract quality | 42.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 83.0 |
 
-**Agent readiness 44.1** — agent-native
+**Agent readiness 45.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -266,6 +312,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
