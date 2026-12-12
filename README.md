@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Prefect is a Python-native workflow orchestration tool for building, scheduling, and monitoring data pipelines with fault tolerance. Prefect provides a hybrid execution model where the cloud control plane coordinates workflows while code and data remain in customer infrastructure, offering both a managed cloud platform and a self-hosted open-source server.
+Prefect is a Python-native workflow orchestration platform that enables teams to build, schedule, monitor, and manage data pipelines, AI agents, and MCP servers. It offers a hybrid execution model where the cloud control plane coordinates workflows while code and data remain on customer infrastructure, supporting both managed cloud and self‑hosted open‑source deployments. Prefect focuses on fault‑tolerant, durable execution, agentic workflows, and secure access governance for modern data and AI workloads. Prefect provides a hybrid execution model where the cloud control plane coordinates workflows while code and data remain in customer infrastructure, offering both a managed cloud platform and a self-hosted open-source server.
 
 **Areas:** Automation · Data Pipeline · Orchestration · Python · Workflows
 
@@ -72,7 +72,7 @@ Prefect is a Python-native workflow orchestration tool for building, scheduling,
 
 Everything profiled for Prefect is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prefect/](https://apis.io/providers/prefect/)** — or go straight to one of the APIs or properties below.
 
-### APIs (63)
+### APIs (66)
 
 - [Prefect Server REST API](https://apis.io/apis/prefect/prefect-server-rest-api/) — The Prefect Server REST API is the self-hosted variant of the Prefect orchestration API for managing workflows, flow runs, task runs, deployments, and work…
 - [Prefect Python SDK](https://apis.io/apis/prefect/prefect-python-sdk/) — The Prefect Python SDK is used to build, test, and execute workflows against the Prefect API. It provides decorators such as @flow and @task for defining…
@@ -136,11 +136,20 @@ Everything profiled for Prefect is published on APIs.io rather than in this repo
 - [Prefect Workspace Team Access API](https://apis.io/apis/prefect/prefect-workspace-team-access-api/) — The Workspace Team Access API from Prefect — 3 operation(s) for workspace team access.
 - [Prefect Workspace User Access API](https://apis.io/apis/prefect/prefect-workspace-user-access-api/) — Manage users' access to a Workspace.
 - [Prefect Workspaces API](https://apis.io/apis/prefect/prefect-workspaces-api/) — Interact with Prefect Cloud Workspaces.
+- [Prefect Admin API](https://apis.io/apis/prefect/prefect-admin-api/) — The Admin API from Prefect, for admin.
+- [Prefect Csrf Token API](https://apis.io/apis/prefect/prefect-csrf-token-api/) — The Csrf Token API from Prefect, for csrf token.
+- [Prefect Flow Run Notification Policies API](https://apis.io/apis/prefect/prefect-flow-run-notification-policies-api/) — The Flow Run Notification Policies API from Prefect, for flow run notification policies.
 - [Prefect Saved Searches API](https://apis.io/apis/prefect/prefect-saved-searches-api/) — Interact with a Workspace's Saved Searches.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Prefect Webhooks](https://apis.io/asyncapis/prefect/prefect-webhooks/)
 
 #### MCP servers (2)
 
@@ -155,7 +164,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prefect Agentic Access](https://apis.io/agentic-access/prefect/prefect-agentic-access/)
 
-#### JSON Schema (170)
+#### JSON Schema (219)
 
 The data models the API reads and writes.
 
@@ -184,7 +193,7 @@ The data models the API reads and writes.
 - [Automation](https://apis.io/schemas/prefect/prefect-automation/)
 - [AutomationCreate](https://apis.io/schemas/prefect/prefect-automation-create/)
 - [AutomationPartialUpdate](https://apis.io/schemas/prefect/prefect-automation-partial-update/)
-- …and 145 more published on APIs.io
+- …and 194 more published on APIs.io
 
 #### JSON-LD (1)
 
